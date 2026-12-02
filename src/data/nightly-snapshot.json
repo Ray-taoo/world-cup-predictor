@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T03:33:03.448Z",
+  "generatedAt": "2026-12-02T11:34:23.661Z",
   "state": {
     "status": "ok",
-    "lastAttemptAt": "2026-12-01T03:33:03.448Z",
-    "lastSuccessAt": "2026-12-01T03:33:03.448Z",
-    "beijingRunDate": "2026-12-01",
-    "targetDate": "2026-12-01,2026-12-02",
+    "lastAttemptAt": "2026-12-02T11:34:23.661Z",
+    "lastSuccessAt": "2026-12-02T11:34:23.661Z",
+    "beijingRunDate": "2026-12-02",
+    "targetDate": "2026-12-02,2026-12-03",
     "targetMatches": 0,
     "oddsFetched": 0,
     "oddsImported": 0,
